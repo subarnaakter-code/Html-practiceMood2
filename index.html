@@ -5,69 +5,94 @@
   <meta http-equiv="X-UA-Compatible" content="IE=Edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>CSS Layout </title>
+  <title>Layout</title>
   
   <!-- HTML -->
   
 
   <!-- Custom Styles -->
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="./css/style.css">
  <style>
  table{
-   
    width:100%;
-   height: 500px;
+   height:500px;
+   background-color: lightpink;
    border-collapse:collapse;
- }
- td{
-   text-align: center;
-   border:2px solid black;
-   font-size: 20px;
-   font-weight: bold;
- }
+   }
+   td{
+     text-align: center;
+     font-size: 20px;
+     font-weight: bold;
+   
+    }
+   
   .header{
-    background-color: green;
-    padding: 10px;
-    color: black;
-    height:70px;
+    background-color: paleturquoise;
+    height:20px;
+    color: white;
+    
+    border:15px solid lightpink
+    
   }
- .navigation{
-   background-color: white;
-   color: black;
-   height:60px;
+ .aside{
+   background-color:palegreen;
+   width:30%;
+   color:white;
+   height:150px;
+   border:15px solid lightpink;
  }
-.sidebar{
-  background-color: greenyellow;
-  width: 30%;
-  color: black;
+.article{
+  background-color: tomato;
+  width: 70%;
+  color: white;
+  height:150px;
+  border:15px solid lightpink;
+  vertical-align: bottom;
+  padding-bottom: 5px;
 }
-.main{
-  background-color:palegreen;
+.image-row{
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+  padding: 10px;
+}
+.image-box{
+  background-color:purple;
+  color: white ;
+  width: 30%;
+  height:100px;
+  display: flex;
+  align-items:center;
+  justify-content:center;
+  
 }
 .footer{
-  background-color: white;
-  height:60px;
-  color: black;
+  background-color: paleturquoise;
+  height: 20px;
+  color:white;
+  border:15px solid lightpink;
 }
 </style>
 </head>
-
 <body>
 <table>
-<tr>
-<td colspan="2" class="header">Header Section</td>
+ <tr>
+ <td colspan="2" class="header" >Header</td>
  </tr>
  <tr>
- <td colspan="2"class="navigation">Navigation Bar</td>
+   <td class="aside">Aside</td>
+   <td class="article">Article
+   <div class="image-row">
+   <div class="image-box">image</div>
+   <div class="image-box">image</div>
+   <div class="image-box">image</div>
+   </div>
+   </td>
  </tr>
  <tr>
- <td class="sidebar">Sidebar Content</td>
- <td class="main">Main Content</td>
+ <td colspan="2" class="footer">Footer</td>
  </tr>
- <tr>
- <td colspan="2" class="footer">Footer Section</td>
- </tr>
-   
+  
 </table>
 </body>
 </html>
